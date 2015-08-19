@@ -1,15 +1,11 @@
-David Weintrop's running list of ideas/comments/quetsions
-
-
-code base:
-	how/where are shpaes of blocks defined?
-	the button block can be dropped inside the right side of: 'x =  ' -> why?
+David Weintrop's running list of TODOs/ideas/comments/quetsions
 
 TODO:
-	add logging event when opening project in new window
-	make top level directory filter to be only nu* directories
-	snippets don't respect the turtle you're talking to (possible just put in an @ symbol)
+* add logging event when opening project in new window
+* remove top-level directory browsing for students
+* make name/link at top-left be student name (not study ID)
+* add all necessary ref pages
+* be smart about where you can drop things in hybrid mode (i.e. full statements get horizontal drop line)
+* add visual indicator help with indentation stuff
 
-Blocks <-> text
-	flag in latest version of droplet
-	pencilcode.view._state.pane.bravo.dropletEditor.showPaletteInTextMode = true 
+
